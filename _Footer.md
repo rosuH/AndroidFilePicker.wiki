@@ -1,0 +1,1 @@
+**If you need an English translation or other localized content, please file an issue immediately or initiate a pull request.**
