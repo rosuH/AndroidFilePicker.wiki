@@ -2,6 +2,22 @@
 
 *Irregular records, if you need to know a specific problem, you can check the [release note](https://github.com/rosuH/AndroidFilePicker/releases) or create a issues.*
 
+
+
+# 0.6.0
+
+>   2019-12-04
+
+-   新增了单选模式，可以使用`enableSingleChoice()`来开启
+-   优化了部分 API 的调用方式，改进了 Java 调用体验，请注意更新调用方式
+-   重构了`FileListAdapter`的实现，将部分外部方法转移到了该类中
+-   对 RecyclerView 使用局部刷新来改进性能方面的体验，也重新实现了全选和取消全选的操作，理论上性能更好了
+
+- Added radio mode, you can enable it with `enableSingleChoice ()`
+- Optimized the calling method of some APIs and improved the Java calling experience, please pay attention to update the calling method
+- Refactored the implementation of `FileListAdapter` and transferred some external methods to this class
+- Use partial refresh on RecyclerView to improve performance experience, and also re-select and unselect all operations, theoretically better performance
+
 # 0.4.0
 > 2019-01-07
 
